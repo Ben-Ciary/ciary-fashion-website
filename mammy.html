@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+        nav{
+            background-color:hotpink;
+            position: fixed;
+            top: 0;
+            left: 0;
+            box-shadow: black;
+            width: 100%;
+           }
+           nav ul{
+               text-align: right;
+               margin-right: 25px;
+           }
+           .{
+               padding: 0;
+               margin: 0;
+           }
+           nav ul li{
+               display: inline;
+               padding-right: 20px;
+               font-size: 20px;
+           }
+           nav ul li a{
+               text-decoration: none;
+               color: black;
+           }
+      .{
+        margin: 0;
+        padding-right: 0;
+        outline: 0;
+        border: 0;
+      }
+      body{
+        height: 100vh;
+        display: flex;
+        place-items: right;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: ivory;
+        padding-top: 100px;
+      }
+      h2{
+        margin-bottom: 3rem;
+        color:black;
+        
+      }
+      form{
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        width: 24rem;
+        gap: 1rem;
+        border: 1px;
+      }
+      input,
+      select,
+      textarea{
+        padding: 1.4rem;
+        background: transparent;
+        border: 1px solid black;
+      }
+      button{
+        width: 8rem;
+        background-color: hotpink;
+        padding: 1.4rem;
+        cursor: pointer;
+        color: whitesmoke;
+      }
+      i{
+        color: hotpink;
+      }
+      image{
+        float:left;
+        
+
+      }
+    </style>
+</head>
+<body>
+    <div id="contact">
+    <main>
+        <nav>
+            <ul>
+                <li><a href="ben.html">Home</a></li>
+                <li><a href="winny.html">about</a></li>
+                <li><a href="ciaru.html">services</a></li>
+                <li><a href="vicky.html">offering</a></li>
+                <li><a href="rannia.html">gallery</a></li>
+                <li><a href="mammy.html">contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div style="margin:left;"> <img src="images/now.jpg"></div>
+   <form action="https://formsubmit.co/ciaryben623@email.com" method="POST">
+    <h2>Send data through email</h2>
+    <i><marquee>Enjoy The Best Services With Us</marquee></i>
+    <input type="text" name="name" placeholder="full name" required><br>
+    <br>
+    <input type="email" name="email" placeholder="email" required><br>
+    <br>
+    <select name="continent">
+        <option> autralia</option>
+        <option>asia</option>
+        <option>kenya</option>
+        <option>south sudan</option>
+        <option>ethopia</option>
+        <option>south africa</option>
+        <option>sudan</option>
+        <option>malawi</option>
+        <option>burudi</option>
+        <option>tanzania</option>
+    </select>
+    <br>
+   <textarea name="message" placeholder="message" required></textarea><br>
+   <br>
+   <button type="submit">Send</button><br>
+</form>
+
+</body>
+</html>
